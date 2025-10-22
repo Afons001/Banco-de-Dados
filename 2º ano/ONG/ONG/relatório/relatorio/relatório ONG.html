@@ -1,0 +1,143 @@
+<html lang="pt-br">
+<head>
+	<meta charset="utf-8">
+	<title>Relatório da ONG</title>
+	<link rel="stylesheet" href="css\ong.css">
+</head>
+<body>
+	<div>
+		<div class="container">
+			<h2>USE DB_ONG</h2>
+			<img src="imagens\use.png" alt="use db_ong" width="200">
+			<p>Esse comando seleciona o banco de dados <br>
+			principal chamado db_ong. Todos os comandos <br>
+			seguintes são executados dentro deste banco.</p>
+		</div>
+		<br>
+		<div class="container">
+			<h2>SELECT/FROM</h2>
+			<img src="imagens\select e from.png" alt="select e from" width="1200">
+			<p>A consulta é feita com base na tabela principal<br> 
+			tb_beneficiario, e utiliza LEFT JOINs para complementar<br>
+			as informações com outras tabelas relacionadas.<br>
+			Na linha do FROM é atribuída uma abreviação à tabela <br>
+			beneficiário, "b" que facilita a referência. Essa tabela é relacionada,<br>
+			na linha de seleção (linha do select), á vários<br>
+			atributos difenrentes que também tem abreviações<br>
+			para representá-las.</p>
+		</div>
+		<br>
+		<div class="container">
+			<div>			
+				<h2>Junções de Tabelas</h2>
+				<h4>Estado Civil</h4>
+				<img src="imagens\left1.png" alt="left join(1)" width="650">
+				<p>Junta os beneficiários à tabela de estado civil<br>
+				para obter o nome do estado civil correspondente ao código armazenado.<br>
+				Usa LEFT JOIN para manter o beneficiário mesmo se <br>
+				a informação de estado civil estiver ausente.</p>
+			</div>
+				<br>
+			<div>
+				<h4>Gênero</h4>
+				<img src="imagens\left2.png" alt="left join(2)" width="550">
+				<p>Junta, à esquerda, os dados presentes<br>
+				na tabela gênero, que recebeu a abreviação "g",<br>
+				com a tabela beneficiário, que está sendo <br>
+				representada pela letra "b".</p>
+			</div>
+				<br>
+			<div>
+				<h4>Bairro</h4>
+				<img src="imagens\left3.png" alt="left join(3)" width="550">
+				<p>Junta a tabela beneficiário com o atributo<br>
+				cd_bairro da tabela de bairros, abreviada como<br>
+				"br", para obter o nome e código do bairro.</p>
+			</div>
+			<br>
+			<div>
+				<h4>Cidade</h4>
+				<img src="imagens\left4.png" alt="left join(4)" width="530">
+				<p>A tabela de bairros possui a informação do<br>
+				código da cidade. Essa junção permite recuperar<br>
+				o nome da cidade do bairro em que o beneficiário reside.</p>
+			</div>
+			<br>
+			<div>
+				<h4>UF (Unidade Federativa)</h4>
+				<img src="imagens\left5.png" alt="left join(5)" width="500">
+				<p>Junta as tabelas de cidade e estado (uf ou <br>
+				unidade federativa) para obter o nome completo<br>
+				do estado referente à sigla. Conecta via campo<br>
+				sg_uf, que representa a	sigla do estado (ex: SP, RJ).</p>
+			</div>
+			<br>
+			<div>
+				<h2>Pesquisa</h2>
+				<img src="imagens\pesquisa.png" alt="pesquisa" width="1700">
+				<hr></hr>
+				<h2>Resultado</h2>
+				<p><h3>Nos é exibido código, nome, data de nascimento,<br>
+				profissão, se trabalha ou não, estado civil, gênero,<br>
+				bairro, cidade e Unidade Federativa.<h3></p>
+				<img src="imagens\resultado.png" alt="resultado" width="1500">
+			</div>
+		</div>
+			<div>
+				<h2>Dashboard 1</h2>
+				<p>Nosso gráfico faz um filtro de benficiários e<br>
+				suas informações. Dependendo da informação requerida,<br>
+				alguns beneficiários aparecerão e outros não.</p>
+				<p>Cada beneficiário é representado por uma cor.</p>
+				<img src="imagens\dashboard.png" alt="Dashboard" width="1500">
+				<br><br><br>
+				<h2>Exemplo de como o dashboard funciona</h2>
+				<p>Foram selecionadas as informações de gênero,<br>
+				profissão, estado civil, unidade ferativa, cidade,<br>
+				bairro e data de nascimento.</p>
+				<p>Cada beneficiário é representado com uma cor.</p>
+				<img src="imagens\exemplo.png" alt="exemplo" width="1500">
+				<hr></hr>
+				<h2>Dashboard 2</h2>
+				<p>Este gráfico é dedicado para o nome do beneficiário,<br>
+				data de conclusão do curso e seu nome.</p>
+				<p>Cada beneficiário é representado com uma cor.</p>
+				<img src="imagens\dashboard2.png" alt="Dashboard 2" width="1500">
+				<br><br><br>
+				<h2>Exemplo de como o dashboard funciona</h2>
+				<p>Pode-se reparar que as informções selecionadas<br>
+				foram ano do curso e nome do curso, com este requerimento<br>
+				de informações, os dados que não são coerentes com<br>
+				o que é pedido são automaticamente filtrados.</p>
+				<p>Cada beneficiário é representado com uma cor.</p>
+				<img src="imagens\exemplo2.png" alt="Exemplo 2" width="1500">
+				<hr></hr>
+				<h2>Dashboard 3</h2>
+				<p>Este dashboard consulta o nome do benefício<br>
+				e qual beneficiário é portador do mesmo.</p>
+				<p>Cada Beneficiário é identificado por uma cor.</p>
+				<img src="imagens\dashboard3.png" alt="Dashboard 3" width="1500">
+				<br><br><br>
+				<h2>Exemplo de como o dashboard funciona</h2>
+				<p>No exemplo a seguir, foi selecionado um benefício<br>
+				específico, os beneficiários apresentados são todos<br>
+				portadores deste benefício.</p>
+				<p>Cada beneficiário é representado com uma cor.</p>
+				<img src="imagens\exemplo3.png" alt="Exemplo 3" width="1500">
+				<hr></hr>
+				<h2>Dashboard 4</h2>
+				<p>Neste gráfico o objetivo é ver as vulnerabilidades<br>
+				que cada beneficiário tem. Desta maneira podemos<br>
+				saber as dificuldades de cada um com mais facilidade<br>
+				e trabalhar de uma melhor maneira para que possamos ajudá-los.</p>
+				<p>Cada vulnerabilidae é identificada por uma cor.</p>
+				<img src="imagens\dashboard4.png" alt="Dashboard 4" width="1500">
+				<br><br><br>
+				<h2>Exemplo de como o dashboard funciona</h2>
+				<p>Com a filtragem executada, podemos ver os beneficiários<br>
+				que são vítimas do desemprego e seus respectivos meses de triagem.</p>
+				<p>Cada vulnerabilidae é identificada por uma cor.</p>
+				<img src="imagens\exemplo4.png" alt="Exemplo 4" width="1500">
+			</div>
+	</div>
+</body>

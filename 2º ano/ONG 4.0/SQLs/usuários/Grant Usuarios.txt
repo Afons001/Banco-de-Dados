@@ -1,0 +1,10 @@
+Admin: GRANT ALL PRIVILEGES ON *.* TO 'user1'@'localhost' IDENTIFIED BY '2PINW3Eb8mu9' WITH GRANT OPTION;
+
+Edtor: GRANT ALL PRIVILEGES ON *.* TO 'user2'@'localhost' IDENTIFIED BY '845r37M4gCGQ';
+
+Visualizador: GRANT SELECT ON *.* TO 'user3'@'localhost' IDENTIFIED BY '3sKNfoTbkC02';
+
+Convidado: GRANT SELECT (nm_beneficiario, nm_beneficio, dt_beneficio) ON 'db_ong'.'tb_beneficario, tb_beneficio, beneficiario_beneficio' TO 'user4'@'localhost' IDENTIFIED BY 'cL2loa9Hx49U';
+
+Convidado: GRANT SELECT (nm_beneficiario, nm_beneficio, dt_beneficio) ON 'db_ong'.'tb_beneficario, tb_beneficio, beneficiario_beneficio' TO 'user5'@'localhost' IDENTIFIED BY '4sKdi0UDZ511';
+
